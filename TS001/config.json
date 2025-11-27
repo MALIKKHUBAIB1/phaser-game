@@ -1,0 +1,8 @@
+{
+    "images":{
+        "background":"./TS001/assets/background.png",
+        "playbtn":"./TS001/assets/playbtn.png",
+        "character1":"./TS001/assets/character1.png",
+        "character2":"./TS001/assets/character2.png"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "images":{
+        "background":"./ES001/assets/background.png",
+        "playbtn":"./ES001/assets/playbtn.png"
+    }
+}

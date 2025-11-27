@@ -1,0 +1,28 @@
+<!-- parent.html -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Parent</title>
+  </head>
+  <body>
+    <h1>Parent Page</h1>
+    <iframe
+      id="gameFrame"
+      src="index.html"
+      width="400"
+      height="300"
+      style="border:1px solid black"
+    ></iframe>
+
+    <script>
+      window.addEventListener("message", (event) => {
+        console.log("Parent received:", event.data);
+        const div = document.getElementById("output");
+        if (div) div.textContent = JSON.stringify(event.data);
+      });
+    </script>
+
+    <p>Message from iframe:</p>
+    <pre id="output">Waiting...</pre>
+  </body>
+</html>

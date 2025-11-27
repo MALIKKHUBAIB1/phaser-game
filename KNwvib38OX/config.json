@@ -1,0 +1,49 @@
+{
+  "images": {
+    "backdrop": "./KNwvib38OX/assets/backdrop.png",
+    "taskpanel": "./KNwvib38OX/assets/taskpanel.png",
+    "playbtn1": "./KNwvib38OX/assets/playbtn1.png",
+    "flappybackground": "./KNwvib38OX/assets/background-day.png",
+    "pipe": "./KNwvib38OX/assets/pipe-green.png",
+    "ground": "./KNwvib38OX/assets/base.png",
+    "gameover": "./KNwvib38OX/assets/gameover.png",
+    "message": "./KNwvib38OX/assets/message.png",
+    "restart": "./KNwvib38OX/assets/restart.png",
+    "lvlboard": "./KNwvib38OX/assets/lvlboard.png",
+    "nxtlvl": "./KNwvib38OX/assets/nxtlvl.png"
+  },
+  "orientation": {
+    "frame": "portrait",
+    "width": 1080,
+    "height": 1920
+  },
+  "text": {
+    "howToPlay": "How to Play",
+    "tapInstructions": "Tap repeatedly to fly and \ndodge oncoming obstacles.",
+    "targetLabel": "Target: ",
+    "gameOver": "Game Over",
+    "yourScore": "Your Score: ",
+    "targetScore": "Target: ",
+    "levelCleared": "Level Cleared"
+  },
+  "audio": {
+    "flap": "./KNwvib38OX/assets/wing.ogg",
+    "score": "./KNwvib38OX/assets/point.ogg",
+    "hit": "./KNwvib38OX/assets/hit.ogg",
+    "die": "./KNwvib38OX/assets/die.ogg"
+  },
+  "level1": {
+    "targetscore": 2,
+    "pipeSpeed": 300,
+    "gravity": 600,
+    "flapVelocity": -100,
+    "gap": 300
+  },
+  "spritesheets": {
+    "doodler": {
+      "path": "./KNwvib38OX/assets/characters.png",
+      "frameWidth": 103,
+      "frameHeight": 143
+    }
+  }
+}

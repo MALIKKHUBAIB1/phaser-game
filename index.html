@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<title>Jungle Escape</title>
+<meta content="width=device-width, initial-scale=1, maximum-scale=5" name="viewport"/>
+<meta content="Flappy Bird" name="title"/>
+<!-- <link href="src/assets/styles/fonts.css" rel="stylesheet"> -->
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
+<style>
+      * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+
+      html, body {
+          height: 100%;
+          overflow: hidden;
+          background-color: #000;
+      }
+
+      #game-container {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: 100vh;
+          width: 100vw;
+      }
+
+      canvas {
+          display: block;
+          margin: 0 auto;
+      }
+  </style>
+<script src="//cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+<script>
+      function loadFont(name, url) {
+          var newFont = new FontFace(name, `url(${url})`);
+          newFont.load().then(function(loaded) {
+              document.fonts.add(loaded);
+          }).catch(function(error) {
+              return error;
+          });
+      }
+      loadFont("Nunito", "TS001/assets/Nunito-ExtraBold.ttf");
+  </script>
+<meta content="Jungle Escape" property="og:title"/><meta content="You find yourself trapped in a dense and perilous jungle. Explore, find clues, and escape before it's too late!" property="og:description"/><meta content="https://games.chaoswale.in/thumbnails/Oz8hxHbsNCOYG1WqaLzVf1ZdcJu1/assets/compressed_e46565d9-cdb2-4eb6-9a28-b5272f084553.jpg" property="og:image"/><meta content="website" property="og:type"/></head>
+<body>
+<div id="game"></div>
+<script src="gamerunner.js" type="module"></script>
+</body>
+</html>
